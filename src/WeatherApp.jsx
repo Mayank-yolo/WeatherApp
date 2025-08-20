@@ -4,14 +4,14 @@ import SearchBox from './component/SearchBox'
 
 function WeatherApp() {
     const [weatherInfo, setWeatherInfo] =useState({
-        city : "Delhi",    
+        city : "Lucknow",    
         feelslike:24.84,
         Temp :25.05,
         tempMin :25.05,
         tempMax :25.05,
         humidity :47,
         pressure : 1005,
-        weather : "haze"
+        weather : "Cloudy"
     });
 
      let updateInfo =(newInfo) =>{
